@@ -21,6 +21,109 @@
 @media(max-width:650px){:root{--gutter:23px}.site-header{height:72px;min-height:72px}.wordmark{font-size:19px}.site-header:after{bottom:0}.desktop-nav{display:none}.workspace-entry{font-size:11px;padding:9px 12px}.menu-toggle{display:block}.mobile-nav{top:72px}.hero{min-height:590px;padding-top:32px;padding-bottom:46px}.hero-main{padding-top:80px}.hero-main h1{font-size:clamp(61px,13.5vw,100px);letter-spacing:-.09em}.hero-sub{font-size:17px;margin-top:23px;margin-left:2px}.hero-sub span{padding:0 9px}.hero-aside{display:none}.section-space{padding-top:62px;padding-bottom:78px}.section-heading{margin-bottom:25px}.section-heading h2{font-size:40px}.section-action{font-size:12px}.project-row{grid-template-columns:30px minmax(0,1fr) 48px 18px;gap:9px;min-height:102px}.project-type{display:none}.project-primary strong{font-size:19px}.project-primary small{font-size:11px}.project-num{font-size:10px}.project-year{font-size:10px}.arrow-icon{font-size:16px}.section-footnote{font-size:10px}.section-footnote>span:last-child{display:none}.tool-preview-grid,.tool-page-grid{grid-template-columns:1fr}.tool-card{min-height:230px;padding:24px}.tool-card-body{margin-top:24px}.tool-card h3{font-size:23px}.tools-section{padding-top:72px}.closing-section{padding-top:95px;padding-bottom:120px}.closing-grid{grid-template-columns:1fr;gap:25px}.closing-grid h2{font-size:59px}.closing-grid p{font-size:15px}.site-footer{flex-wrap:wrap}.footer-links{order:3;width:100%;justify-content:space-between}.listing-page{padding-top:43px;padding-bottom:68px}.listing-intro{margin-bottom:32px}.listing-intro h1{font-size:clamp(40px,9.5vw,58px);letter-spacing:-.065em}.listing-intro p{font-size:16px}.list-controls{display:block}.sort-caption{display:block;margin:14px 0 0;font-size:12px}.filters{gap:12px 17px}.filters button{font-size:14px;padding:9px 0 10px;min-height:40px}.portfolio-list .project-row{min-height:104px}.about-page{padding-top:80px}.about-page h1{font-size:56px}.about-lines{margin-top:100px}.about-lines>div{grid-template-columns:1fr;gap:15px}.about-lines p{font-size:16px}.detail-page{padding-top:35px}.detail-head{padding-top:80px}.detail-head h1{font-size:56px}.detail-en{font-size:17px;margin-bottom:45px}.detail-meta{gap:15px}.detail-lead{margin:88px 0 105px;font-size:27px}.detail-block{grid-template-columns:1fr;gap:24px;padding:30px 0 48px}.detail-block p{font-size:18px}.tool-detail-actions{margin:-30px 0 70px;flex-wrap:wrap}.private-page{padding-top:90px}.private-page h1{font-size:67px}.private-message{margin-top:90px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
+
+
+/* Typography refinement — one consistent scale across all pages */
+:root{
+  --type-meta:12px;
+  --type-label:13px;
+  --type-body:15px;
+  --type-body-lg:17px;
+  --type-card:clamp(20px,1.8vw,24px);
+  --type-section:clamp(38px,4.15vw,58px);
+  --type-page:clamp(52px,5.3vw,72px);
+  --type-display:clamp(64px,7.4vw,104px);
+  --type-hero:clamp(78px,9vw,132px);
+  --type-lead:clamp(24px,2.65vw,38px);
+}
+body{font-size:var(--type-body);line-height:1.55}
+.desktop-nav a{font-size:14px}
+.workspace-entry{font-size:13px}
+.mobile-nav a{font-size:20px}
+.overline,.hero-index,.eyebrow{font-size:var(--type-meta);letter-spacing:.12em}
+.hero-main h1{font-size:var(--type-hero);line-height:1.04;letter-spacing:-.085em}
+.hero-sub{font-size:clamp(18px,1.7vw,22px)}
+.hero-cta{font-size:14px}
+.hero-aside{font-size:var(--type-label)}
+.section-heading h2{font-size:var(--type-section)}
+.section-action,.text-link{font-size:14px}
+.project-num,.project-type,.project-year{font-size:var(--type-label)}
+.project-primary strong{font-size:var(--type-card)}
+.project-primary small{font-size:var(--type-meta)}
+.arrow-icon{font-size:18px}
+.section-footnote,.list-end{font-size:var(--type-label)}
+.tool-kicker{font-size:var(--type-meta)}
+.tool-card h3{font-size:21px}
+.tool-card p{font-size:14px}
+.tool-card-tail{font-size:var(--type-meta)}
+.closing-grid h2{font-size:clamp(48px,6.3vw,84px)}
+.closing-grid p{font-size:var(--type-body-lg)}
+.footer-name{font-size:16px}
+.footer-links a,.site-footer>span{font-size:var(--type-meta)}
+.listing-intro h1{font-size:var(--type-page)}
+.listing-intro p{font-size:var(--type-body-lg)}
+.filters button{font-size:14px}
+.sort-caption{font-size:var(--type-label)}
+.empty-state .empty-kicker{font-size:var(--type-meta)}
+.empty-state h3{font-size:23px}
+.empty-state p{font-size:var(--type-body)}
+.empty-state .empty-link{font-size:14px}
+.section-intro-line{font-size:var(--type-meta)}
+.about-page h1,.detail-head h1,.private-page h1,.missing-page h1{font-size:var(--type-display)}
+.about-sub{font-size:clamp(20px,2vw,26px)}
+.about-lines span{font-size:var(--type-label)}
+.about-lines p{font-size:var(--type-body-lg)}
+.back-link{font-size:var(--type-label)}
+.detail-en{font-size:20px}
+.detail-meta{font-size:var(--type-label)}
+.detail-lead{font-size:var(--type-lead);line-height:1.45}
+.detail-index{font-size:var(--type-label)}
+.detail-block p{font-size:var(--type-body-lg);line-height:1.8}
+.detail-warning{font-size:var(--type-meta)}
+.pill-primary,.pill-disabled{font-size:14px}
+.private-page>p{font-size:19px}
+.private-message strong{font-size:18px}
+.private-message span{font-size:14px}
+.private-lock{font-size:25px}
+.missing-page p{font-size:17px}
+
+@media(max-width:960px){
+  :root{
+    --type-hero:clamp(72px,10vw,112px);
+    --type-section:clamp(38px,5vw,50px);
+    --type-page:clamp(50px,6vw,64px);
+    --type-display:clamp(58px,7.5vw,88px);
+    --type-lead:clamp(24px,3.5vw,34px);
+    --type-card:clamp(20px,2.4vw,24px);
+  }
+}
+@media(max-width:650px){
+  :root{
+    --type-hero:clamp(54px,12.5vw,72px);
+    --type-section:clamp(34px,8.2vw,44px);
+    --type-page:clamp(42px,9.5vw,58px);
+    --type-display:clamp(48px,11vw,66px);
+    --type-lead:clamp(23px,6vw,29px);
+    --type-card:clamp(18px,4.7vw,20px);
+  }
+  .hero-main h1{line-height:1.06}
+  .hero-sub{font-size:17px}
+  .section-action{font-size:13px}
+  .project-num,.project-year{font-size:var(--type-meta)}
+  .project-primary small{font-size:var(--type-meta)}
+  .arrow-icon{font-size:16px}
+  .section-footnote,.list-end{font-size:var(--type-meta)}
+  .tool-card h3{font-size:20px}
+  .closing-grid h2{font-size:clamp(42px,10.5vw,52px)}
+  .closing-grid p{font-size:16px}
+  .listing-intro p{font-size:16px}
+  .about-lines p{font-size:16px}
+  .detail-en{font-size:17px}
+  .detail-block p{font-size:17px}
+  .private-page>p{font-size:18px}
+  .missing-page p{font-size:16px}
+}
+
 </style>
   
 </head>
